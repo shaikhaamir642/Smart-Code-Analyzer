@@ -1,0 +1,11 @@
+# Dependency directories
+node_modules/
+
+# Environment variables (CRITICAL)
+.env
+
+# MacOS junk files
+.DS_Store
+
+# Optional npm log
+npm-debug.log
